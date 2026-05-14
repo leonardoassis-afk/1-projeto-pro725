@@ -55,3 +55,4 @@ Tempo até a Falha (horas)	CustoTrabalho ($)	CustoPeças ($)	CustoTotal ($)
 14587	51	228	279
 14610	51	240	291
 15070	68	269	337
+izzy esteve auqui
